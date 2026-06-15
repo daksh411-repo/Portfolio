@@ -17,10 +17,13 @@ const imageUrls = [
   "/images/next2.webp",
   "/images/node2.webp",
   "/images/express.webp",
-  "/images/mongo.webp",
   "/images/mysql.webp",
   "/images/typescript.webp",
-  "/images/javascript.webp",
+  "/images/python.svg",
+  "/images/cpp.svg",
+  "/images/c.svg",
+  "/images/pandas.svg",
+  "/images/numpy.svg",
 ];
 const textures = imageUrls.map((url) => textureLoader.load(url));
 

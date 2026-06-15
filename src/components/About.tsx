@@ -6,9 +6,7 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic quis
-          dolores numquam iusto Ratione earum ducimus autem id iure pariatur
-          dolorum quae maiores.
+          Computer Science and Business Systems undergraduate with strong foundations in software development, data analytics, machine learning, and problem solving. Skilled in Python, Java, C++, SQL, Power BI, Advanced Excel, and modern AI tools. Experienced in building automation solutions and working with data analysis libraries. Passionate about leveraging technology and AI-driven solutions to solve real-world problems.
         </p>
       </div>
     </div>

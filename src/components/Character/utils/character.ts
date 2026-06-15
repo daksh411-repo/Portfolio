@@ -34,6 +34,33 @@ const setCharacter = (
                 child.castShadow = true;
                 child.receiveShadow = true;
                 mesh.frustumCulled = true;
+                
+                // Change the model colors to match the theme (black and light purple)
+                if (mesh.name === "BODY.SHIRT") {
+                  if (!Array.isArray(mesh.material)) {
+                    mesh.material = mesh.material.clone();
+                    (mesh.material as THREE.MeshStandardMaterial).color.setHex(0x0cb298); // Dark green
+                  }
+                } else if (mesh.name === "Pant") {
+                  if (!Array.isArray(mesh.material)) {
+                    mesh.material = mesh.material.clone();
+                    (mesh.material as THREE.MeshStandardMaterial).color.setHex(0x151515); // Dark grey
+                  }
+                } else if (mesh.name === "Shoe" || mesh.name === "Sole") {
+                  if (!Array.isArray(mesh.material)) {
+                    mesh.material = mesh.material.clone();
+                    (mesh.material as THREE.MeshStandardMaterial).color.setHex(0x0b080c); // Background color
+                  }
+                } else if (mesh.name === "hair") {
+                  if (!Array.isArray(mesh.material)) {
+                    mesh.material = mesh.material.clone();
+                    (mesh.material as THREE.MeshStandardMaterial).color.setHex(0x000000); // Black hair
+                  }
+                } else if (!Array.isArray(mesh.material) && mesh.material.name === "default") {
+                  // Anything else using the 'default' material is part of the skin (Face, Neck, Hands, Ears, etc.)
+                  mesh.material = mesh.material.clone();
+                  (mesh.material as THREE.MeshStandardMaterial).color.setHex(0xe0ac69); // Natural skin tone
+                }
               }
             });
             resolve(gltf);

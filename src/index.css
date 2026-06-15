@@ -58,7 +58,7 @@ main {
 body {
   margin: 0;
   height: auto;
-  background-color: #000;
+  background-color: #000000;
   flex-grow: 1;
   --cWidth: calc(100% - 30px);
   --cMaxWidth: 1920px;
